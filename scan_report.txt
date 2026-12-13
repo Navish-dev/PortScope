@@ -1,0 +1,25 @@
+==========================================================
+SAFE TCP PORT SCANNER
+Target : 192.168.56.101
+Ports  : 1024 selected
+Scope  : localhost / one private VM only
+==========================================================
+
+SCAN RESULTS
+----------------------------------------------------------
+PORT      STATE       COMMON SERVICE
+21        OPEN        ftp
+22        OPEN        ssh
+23        OPEN        telnet
+53        OPEN        domain
+80        OPEN        http
+110       OPEN        pop3
+111       OPEN        sunrpc
+139       OPEN        netbios-ssn
+445       OPEN        microsoft-ds
+512       OPEN        exec
+513       OPEN        login
+514       OPEN        cmd
+----------------------------------------------------------
+Completed: 1024 TCP ports checked; 12 open.
+Note: service names are common port assignments, not proof of the software actually running.
