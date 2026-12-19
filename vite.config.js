@@ -31,6 +31,7 @@ function install(server) {
 }
 
 export default defineConfig({
+  base: "./",
   server: { host: "127.0.0.1" },
   preview: { host: "127.0.0.1" },
   define: { __REPORT_TIME__: statSync("scan_report.txt").mtimeMs },

@@ -1,5 +1,7 @@
 # PortScope
 
+[Open the live demo](https://navish-dev.github.io/PortScope/). The hosted build is static, so report viewing, import, search, notes and export work there. Local listener scans and the monitor need the development server described below.
+
 PortScope started as a Python networking lab. The original output in `scan_report.txt` lists 12 open ports out of 1,024 checked. The React app makes that text easier to search and answers a second question: which TCP ports changed between two snapshots of the same computer?
 
 ## Follow one result through the code
